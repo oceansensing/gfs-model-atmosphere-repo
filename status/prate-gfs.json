@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "product": "prate-gfs",
+ "title": "GFS precipitation rate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T16:37:06Z",
+ "updated": "2026-12-05T16:37:06Z",
+ "hour": "2026-12-05T16:00:00Z",
+ "modelRun": "2026-12-05T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-05T16:00:00Z"
+ ],
+ "files": {
+  "prate-gfs.json": {
+   "bytes": 4625890,
+   "sha256": "20ac14b0142bc39d732107e4bbca2224cde3b2f191607deb524750c4d2118af2"
+  },
+  "prate-gfs.v20261205T1500Z.json": {
+   "bytes": 4605161
+  },
+  "prate-gfs.v20261205T1600Z.json": {
+   "bytes": 4617642
+  },
+  "prate-gfs.v20261205T1700Z.json": {
+   "bytes": 4614912
+  },
+  "prate-gfs.v20261205T1800Z.json": {
+   "bytes": 4611908
+  },
+  "prate-gfs.v20261205T1900Z.json": {
+   "bytes": 4608616
+  },
+  "prate-gfs.v20261205T2000Z.json": {
+   "bytes": 4606009
+  },
+  "prate-gfs.v20261205T2100Z.json": {
+   "bytes": 4605277
+  },
+  "prate-gfs.v20261205T2200Z.json": {
+   "bytes": 4604471
+  },
+  "prate-gfs.v20261205T2300Z.json": {
+   "bytes": 4593027
+  },
+  "prate-gfs.v20261206T0000Z.json": {
+   "bytes": 4592315
+  },
+  "prate-gfs.v20261206T0100Z.json": {
+   "bytes": 4592079
+  },
+  "prate-gfs.v20261206T0200Z.json": {
+   "bytes": 4591421
+  },
+  "prate-gfs.v20261206T0300Z.json": {
+   "bytes": 4591739
+  },
+  "prate-gfs.v20261206T0400Z.json": {
+   "bytes": 4591983
+  },
+  "prate-gfs.v20261206T0500Z.json": {
+   "bytes": 4591229
+  },
+  "prate-gfs.v20261206T0600Z.json": {
+   "bytes": 4590973
+  },
+  "prate-gfs.v20261206T0700Z.json": {
+   "bytes": 4593056
+  },
+  "prate-gfs.v20261206T0800Z.json": {
+   "bytes": 4602937
+  },
+  "prate-gfs.v20261206T0900Z.json": {
+   "bytes": 4588026
+  },
+  "prate-gfs.v20261206T1000Z.json": {
+   "bytes": 4586772
+  },
+  "prate-gfs.v20261206T1100Z.json": {
+   "bytes": 4582790
+  },
+  "prate-gfs.v20261206T1200Z.json": {
+   "bytes": 4580854
+  },
+  "prate-gfs.v20261206T1300Z.json": {
+   "bytes": 4592219
+  },
+  "prate-gfs.v20261206T1400Z.json": {
+   "bytes": 4579205
+  },
+  "prate-gfs.v20261206T1500Z.json": {
+   "bytes": 4577880
+  },
+  "prate-gfs.v20261206T1600Z.json": {
+   "bytes": 4576515
+  },
+  "prate-gfs.v20261206T1700Z.json": {
+   "bytes": 4574299
+  },
+  "prate-gfs.v20261206T1800Z.json": {
+   "bytes": 4571456
+  },
+  "prate-gfs.v20261206T1900Z.json": {
+   "bytes": 4570071
+  },
+  "prate-gfs.v20261206T2000Z.json": {
+   "bytes": 4579408
+  },
+  "prate-gfs.v20261206T2100Z.json": {
+   "bytes": 4566760
+  },
+  "prate-gfs.v20261206T2200Z.json": {
+   "bytes": 4566730
+  },
+  "prate-gfs.v20261206T2300Z.json": {
+   "bytes": 4576384
+  },
+  "prate-gfs.v20261207T0000Z.json": {
+   "bytes": 4576850
+  },
+  "prate-gfs.v20261207T0100Z.json": {
+   "bytes": 4567776
+  },
+  "prate-gfs.v20261207T0200Z.json": {
+   "bytes": 4568475
+  },
+  "prate-gfs.v20261207T0300Z.json": {
+   "bytes": 4569555
+  },
+  "prate-gfs.v20261207T0400Z.json": {
+   "bytes": 4570055
+  },
+  "prate-gfs.v20261207T0500Z.json": {
+   "bytes": 4569515
+  },
+  "prate-gfs.v20261207T0600Z.json": {
+   "bytes": 4569387
+  },
+  "prate-gfs.v20261207T0700Z.json": {
+   "bytes": 4576486
+  },
+  "prate-gfs.v20261207T0800Z.json": {
+   "bytes": 4579615
+  },
+  "prate-gfs.v20261207T0900Z.json": {
+   "bytes": 4578437
+  },
+  "prate-gfs.v20261207T1000Z.json": {
+   "bytes": 4576509
+  },
+  "prate-gfs.v20261207T1100Z.json": {
+   "bytes": 4588691
+  },
+  "prate-gfs.v20261207T1200Z.json": {
+   "bytes": 4585868
+  },
+  "prate-gfs.v20261207T1300Z.json": {
+   "bytes": 4584547
+  },
+  "prate-gfs.v20261207T1400Z.json": {
+   "bytes": 4583256
+  },
+  "prate-gfs.v20261207T1500Z.json": {
+   "bytes": 4583315
+  },
+  "prate-gfs.v20261207T1600Z.json": {
+   "bytes": 4581733
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "product": "wspd-gfs",
+ "title": "GFS 10 m wind speed",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T16:37:06Z",
+ "updated": "2026-12-05T16:37:06Z",
+ "hour": "2026-12-05T16:00:00Z",
+ "modelRun": "2026-12-05T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-05T16:00:00Z"
+ ],
+ "files": {
+  "wspd-gfs.json": {
+   "bytes": 5260283,
+   "sha256": "4f80bcbf0baa7becffc5de22446509331f1c2a29f209ed76cf5b9962fad02926"
+  },
+  "wspd-gfs.v20261205T1500Z.json": {
+   "bytes": 5248648
+  },
+  "wspd-gfs.v20261205T1600Z.json": {
+   "bytes": 5252108
+  },
+  "wspd-gfs.v20261205T1700Z.json": {
+   "bytes": 5251095
+  },
+  "wspd-gfs.v20261205T1800Z.json": {
+   "bytes": 5252197
+  },
+  "wspd-gfs.v20261205T1900Z.json": {
+   "bytes": 5250036
+  },
+  "wspd-gfs.v20261205T2000Z.json": {
+   "bytes": 5248944
+  },
+  "wspd-gfs.v20261205T2100Z.json": {
+   "bytes": 5243943
+  },
+  "wspd-gfs.v20261205T2200Z.json": {
+   "bytes": 5239631
+  },
+  "wspd-gfs.v20261205T2300Z.json": {
+   "bytes": 5235040
+  },
+  "wspd-gfs.v20261206T0000Z.json": {
+   "bytes": 5234797
+  },
+  "wspd-gfs.v20261206T0100Z.json": {
+   "bytes": 5236302
+  },
+  "wspd-gfs.v20261206T0200Z.json": {
+   "bytes": 5236328
+  },
+  "wspd-gfs.v20261206T0300Z.json": {
+   "bytes": 5237587
+  },
+  "wspd-gfs.v20261206T0400Z.json": {
+   "bytes": 5238286
+  },
+  "wspd-gfs.v20261206T0500Z.json": {
+   "bytes": 5238760
+  },
+  "wspd-gfs.v20261206T0600Z.json": {
+   "bytes": 5240913
+  },
+  "wspd-gfs.v20261206T0700Z.json": {
+   "bytes": 5241594
+  },
+  "wspd-gfs.v20261206T0800Z.json": {
+   "bytes": 5242836
+  },
+  "wspd-gfs.v20261206T0900Z.json": {
+   "bytes": 5243600
+  },
+  "wspd-gfs.v20261206T1000Z.json": {
+   "bytes": 5243797
+  },
+  "wspd-gfs.v20261206T1100Z.json": {
+   "bytes": 5245139
+  },
+  "wspd-gfs.v20261206T1200Z.json": {
+   "bytes": 5245771
+  },
+  "wspd-gfs.v20261206T1300Z.json": {
+   "bytes": 5244689
+  },
+  "wspd-gfs.v20261206T1400Z.json": {
+   "bytes": 5244364
+  },
+  "wspd-gfs.v20261206T1500Z.json": {
+   "bytes": 5244388
+  },
+  "wspd-gfs.v20261206T1600Z.json": {
+   "bytes": 5243925
+  },
+  "wspd-gfs.v20261206T1700Z.json": {
+   "bytes": 5244042
+  },
+  "wspd-gfs.v20261206T1800Z.json": {
+   "bytes": 5244592
+  },
+  "wspd-gfs.v20261206T1900Z.json": {
+   "bytes": 5244254
+  },
+  "wspd-gfs.v20261206T2000Z.json": {
+   "bytes": 5244271
+  },
+  "wspd-gfs.v20261206T2100Z.json": {
+   "bytes": 5243298
+  },
+  "wspd-gfs.v20261206T2200Z.json": {
+   "bytes": 5244064
+  },
+  "wspd-gfs.v20261206T2300Z.json": {
+   "bytes": 5244332
+  },
+  "wspd-gfs.v20261207T0000Z.json": {
+   "bytes": 5244477
+  },
+  "wspd-gfs.v20261207T0100Z.json": {
+   "bytes": 5244816
+  },
+  "wspd-gfs.v20261207T0200Z.json": {
+   "bytes": 5244324
+  },
+  "wspd-gfs.v20261207T0300Z.json": {
+   "bytes": 5243894
+  },
+  "wspd-gfs.v20261207T0400Z.json": {
+   "bytes": 5244502
+  },
+  "wspd-gfs.v20261207T0500Z.json": {
+   "bytes": 5244397
+  },
+  "wspd-gfs.v20261207T0600Z.json": {
+   "bytes": 5244445
+  },
+  "wspd-gfs.v20261207T0700Z.json": {
+   "bytes": 5244664
+  },
+  "wspd-gfs.v20261207T0800Z.json": {
+   "bytes": 5242657
+  },
+  "wspd-gfs.v20261207T0900Z.json": {
+   "bytes": 5244338
+  },
+  "wspd-gfs.v20261207T1000Z.json": {
+   "bytes": 5244498
+  },
+  "wspd-gfs.v20261207T1100Z.json": {
+   "bytes": 5243179
+  },
+  "wspd-gfs.v20261207T1200Z.json": {
+   "bytes": 5242670
+  },
+  "wspd-gfs.v20261207T1300Z.json": {
+   "bytes": 5241911
+  },
+  "wspd-gfs.v20261207T1400Z.json": {
+   "bytes": 5240642
+  },
+  "wspd-gfs.v20261207T1500Z.json": {
+   "bytes": 5239169
+  },
+  "wspd-gfs.v20261207T1600Z.json": {
+   "bytes": 5238390
+  }
+ }
+}
