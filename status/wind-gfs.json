@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "wind-gfs",
+ "title": "GFS 10 m wind",
+ "fate": "held",
+ "reason": "failed the consumer contract",
+ "checked": "2026-12-06T15:29:48Z",
+ "updated": "2026-12-06T15:29:48Z",
+ "hour": "2026-12-06T15:00:00Z",
+ "modelRun": "2026-12-06T06:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-06T15:00:00Z"
+ ],
+ "files": {
+  "wind-gfs.json": {
+   "bytes": 9114503,
+   "sha256": "b6b7beaffa721d3405f743cd6aecbd058f79e98071d0fc13508456fbe3028cdc"
+  },
+  "wind-gfs.v20261206T1500Z.json": {
+   "bytes": 9098131
+  }
+ }
+}

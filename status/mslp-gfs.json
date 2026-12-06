@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "product": "mslp-gfs",
+ "title": "GFS sea-level pressure",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-06T16:40:04Z",
+ "updated": "2026-12-06T16:40:04Z",
+ "hour": "2026-12-06T16:00:00Z",
+ "modelRun": "2026-12-06T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-06T16:00:00Z"
+ ],
+ "files": {
+  "mslp-gfs.json": {
+   "bytes": 7070903,
+   "sha256": "f93e159369ed0c8ffd86ee4adc714ae7ac8027dd4cd862f85067875427786d78"
+  },
+  "mslp-gfs.v20261206T1500Z.json": {
+   "bytes": 7063308
+  },
+  "mslp-gfs.v20261206T1600Z.json": {
+   "bytes": 7062728
+  },
+  "mslp-gfs.v20261206T1700Z.json": {
+   "bytes": 7063428
+  },
+  "mslp-gfs.v20261206T1800Z.json": {
+   "bytes": 7064708
+  },
+  "mslp-gfs.v20261206T1900Z.json": {
+   "bytes": 7066091
+  },
+  "mslp-gfs.v20261206T2000Z.json": {
+   "bytes": 7066808
+  },
+  "mslp-gfs.v20261206T2100Z.json": {
+   "bytes": 7067090
+  },
+  "mslp-gfs.v20261206T2200Z.json": {
+   "bytes": 7067776
+  },
+  "mslp-gfs.v20261206T2300Z.json": {
+   "bytes": 7068608
+  },
+  "mslp-gfs.v20261207T0000Z.json": {
+   "bytes": 7068360
+  },
+  "mslp-gfs.v20261207T0100Z.json": {
+   "bytes": 7067463
+  },
+  "mslp-gfs.v20261207T0200Z.json": {
+   "bytes": 7066410
+  },
+  "mslp-gfs.v20261207T0300Z.json": {
+   "bytes": 7064288
+  },
+  "mslp-gfs.v20261207T0400Z.json": {
+   "bytes": 7062289
+  },
+  "mslp-gfs.v20261207T0500Z.json": {
+   "bytes": 7060787
+  },
+  "mslp-gfs.v20261207T0600Z.json": {
+   "bytes": 7058779
+  },
+  "mslp-gfs.v20261207T0700Z.json": {
+   "bytes": 7057084
+  },
+  "mslp-gfs.v20261207T0800Z.json": {
+   "bytes": 7056154
+  },
+  "mslp-gfs.v20261207T0900Z.json": {
+   "bytes": 7056113
+  },
+  "mslp-gfs.v20261207T1000Z.json": {
+   "bytes": 7057183
+  },
+  "mslp-gfs.v20261207T1100Z.json": {
+   "bytes": 7058225
+  },
+  "mslp-gfs.v20261207T1200Z.json": {
+   "bytes": 7059453
+  },
+  "mslp-gfs.v20261207T1300Z.json": {
+   "bytes": 7059432
+  },
+  "mslp-gfs.v20261207T1400Z.json": {
+   "bytes": 7059147
+  },
+  "mslp-gfs.v20261207T1500Z.json": {
+   "bytes": 7059775
+  },
+  "mslp-gfs.v20261207T1600Z.json": {
+   "bytes": 7060122
+  },
+  "mslp-gfs.v20261207T1700Z.json": {
+   "bytes": 7061083
+  },
+  "mslp-gfs.v20261207T1800Z.json": {
+   "bytes": 7062525
+  },
+  "mslp-gfs.v20261207T1900Z.json": {
+   "bytes": 7064042
+  },
+  "mslp-gfs.v20261207T2000Z.json": {
+   "bytes": 7065352
+  },
+  "mslp-gfs.v20261207T2100Z.json": {
+   "bytes": 7066009
+  },
+  "mslp-gfs.v20261207T2200Z.json": {
+   "bytes": 7066373
+  },
+  "mslp-gfs.v20261207T2300Z.json": {
+   "bytes": 7066187
+  },
+  "mslp-gfs.v20261208T0000Z.json": {
+   "bytes": 7066070
+  },
+  "mslp-gfs.v20261208T0100Z.json": {
+   "bytes": 7065673
+  },
+  "mslp-gfs.v20261208T0200Z.json": {
+   "bytes": 7064700
+  },
+  "mslp-gfs.v20261208T0300Z.json": {
+   "bytes": 7063276
+  },
+  "mslp-gfs.v20261208T0400Z.json": {
+   "bytes": 7061770
+  },
+  "mslp-gfs.v20261208T0500Z.json": {
+   "bytes": 7060885
+  },
+  "mslp-gfs.v20261208T0600Z.json": {
+   "bytes": 7060561
+  },
+  "mslp-gfs.v20261208T0700Z.json": {
+   "bytes": 7060817
+  },
+  "mslp-gfs.v20261208T0800Z.json": {
+   "bytes": 7062086
+  },
+  "mslp-gfs.v20261208T0900Z.json": {
+   "bytes": 7063040
+  },
+  "mslp-gfs.v20261208T1000Z.json": {
+   "bytes": 7063960
+  },
+  "mslp-gfs.v20261208T1100Z.json": {
+   "bytes": 7064937
+  },
+  "mslp-gfs.v20261208T1200Z.json": {
+   "bytes": 7066136
+  },
+  "mslp-gfs.v20261208T1300Z.json": {
+   "bytes": 7067155
+  },
+  "mslp-gfs.v20261208T1400Z.json": {
+   "bytes": 7067536
+  },
+  "mslp-gfs.v20261208T1500Z.json": {
+   "bytes": 7067614
+  },
+  "mslp-gfs.v20261208T1600Z.json": {
+   "bytes": 7067757
+  }
+ }
+}

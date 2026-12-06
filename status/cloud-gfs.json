@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "product": "cloud-gfs",
+ "title": "GFS total cloud cover",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-06T16:40:04Z",
+ "updated": "2026-12-06T16:40:04Z",
+ "hour": "2026-12-06T16:00:00Z",
+ "modelRun": "2026-12-06T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-06T16:00:00Z"
+ ],
+ "files": {
+  "cloud-gfs.json": {
+   "bytes": 4628144,
+   "sha256": "16747902e7abe07f034b858cb38d638c1373a2a9b2c3fb0a83a72d99313f7ef2"
+  },
+  "cloud-gfs.v20261206T1500Z.json": {
+   "bytes": 4626818
+  },
+  "cloud-gfs.v20261206T1600Z.json": {
+   "bytes": 4619896
+  },
+  "cloud-gfs.v20261206T1700Z.json": {
+   "bytes": 4625796
+  },
+  "cloud-gfs.v20261206T1800Z.json": {
+   "bytes": 4627989
+  },
+  "cloud-gfs.v20261206T1900Z.json": {
+   "bytes": 4625622
+  },
+  "cloud-gfs.v20261206T2000Z.json": {
+   "bytes": 4627598
+  },
+  "cloud-gfs.v20261206T2100Z.json": {
+   "bytes": 4629504
+  },
+  "cloud-gfs.v20261206T2200Z.json": {
+   "bytes": 4630990
+  },
+  "cloud-gfs.v20261206T2300Z.json": {
+   "bytes": 4630341
+  },
+  "cloud-gfs.v20261207T0000Z.json": {
+   "bytes": 4629004
+  },
+  "cloud-gfs.v20261207T0100Z.json": {
+   "bytes": 4625460
+  },
+  "cloud-gfs.v20261207T0200Z.json": {
+   "bytes": 4622691
+  },
+  "cloud-gfs.v20261207T0300Z.json": {
+   "bytes": 4621992
+  },
+  "cloud-gfs.v20261207T0400Z.json": {
+   "bytes": 4621272
+  },
+  "cloud-gfs.v20261207T0500Z.json": {
+   "bytes": 4620470
+  },
+  "cloud-gfs.v20261207T0600Z.json": {
+   "bytes": 4619173
+  },
+  "cloud-gfs.v20261207T0700Z.json": {
+   "bytes": 4603525
+  },
+  "cloud-gfs.v20261207T0800Z.json": {
+   "bytes": 4605828
+  },
+  "cloud-gfs.v20261207T0900Z.json": {
+   "bytes": 4609590
+  },
+  "cloud-gfs.v20261207T1000Z.json": {
+   "bytes": 4613521
+  },
+  "cloud-gfs.v20261207T1100Z.json": {
+   "bytes": 4617177
+  },
+  "cloud-gfs.v20261207T1200Z.json": {
+   "bytes": 4618414
+  },
+  "cloud-gfs.v20261207T1300Z.json": {
+   "bytes": 4622122
+  },
+  "cloud-gfs.v20261207T1400Z.json": {
+   "bytes": 4627695
+  },
+  "cloud-gfs.v20261207T1500Z.json": {
+   "bytes": 4631439
+  },
+  "cloud-gfs.v20261207T1600Z.json": {
+   "bytes": 4634492
+  },
+  "cloud-gfs.v20261207T1700Z.json": {
+   "bytes": 4635620
+  },
+  "cloud-gfs.v20261207T1800Z.json": {
+   "bytes": 4635200
+  },
+  "cloud-gfs.v20261207T1900Z.json": {
+   "bytes": 4633050
+  },
+  "cloud-gfs.v20261207T2000Z.json": {
+   "bytes": 4631629
+  },
+  "cloud-gfs.v20261207T2100Z.json": {
+   "bytes": 4628115
+  },
+  "cloud-gfs.v20261207T2200Z.json": {
+   "bytes": 4626761
+  },
+  "cloud-gfs.v20261207T2300Z.json": {
+   "bytes": 4624796
+  },
+  "cloud-gfs.v20261208T0000Z.json": {
+   "bytes": 4622663
+  },
+  "cloud-gfs.v20261208T0100Z.json": {
+   "bytes": 4618995
+  },
+  "cloud-gfs.v20261208T0200Z.json": {
+   "bytes": 4614692
+  },
+  "cloud-gfs.v20261208T0300Z.json": {
+   "bytes": 4614578
+  },
+  "cloud-gfs.v20261208T0400Z.json": {
+   "bytes": 4613161
+  },
+  "cloud-gfs.v20261208T0500Z.json": {
+   "bytes": 4613557
+  },
+  "cloud-gfs.v20261208T0600Z.json": {
+   "bytes": 4610466
+  },
+  "cloud-gfs.v20261208T0700Z.json": {
+   "bytes": 4600107
+  },
+  "cloud-gfs.v20261208T0800Z.json": {
+   "bytes": 4603904
+  },
+  "cloud-gfs.v20261208T0900Z.json": {
+   "bytes": 4609881
+  },
+  "cloud-gfs.v20261208T1000Z.json": {
+   "bytes": 4611724
+  },
+  "cloud-gfs.v20261208T1100Z.json": {
+   "bytes": 4614056
+  },
+  "cloud-gfs.v20261208T1200Z.json": {
+   "bytes": 4614709
+  },
+  "cloud-gfs.v20261208T1300Z.json": {
+   "bytes": 4615674
+  },
+  "cloud-gfs.v20261208T1400Z.json": {
+   "bytes": 4614557
+  },
+  "cloud-gfs.v20261208T1500Z.json": {
+   "bytes": 4614502
+  },
+  "cloud-gfs.v20261208T1600Z.json": {
+   "bytes": 4618644
+  }
+ }
+}

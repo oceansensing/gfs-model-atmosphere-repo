@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "generated": "2026-12-06T16:40:04Z",
+ "mode": "full",
+ "fates": {
+  "wind-gfs": "held",
+  "wspd-gfs": "fresh",
+  "air-gfs": "fresh",
+  "air850-gfs": "fresh",
+  "mslp-gfs": "fresh",
+  "hgt500-gfs": "fresh",
+  "cloud-gfs": "fresh",
+  "prate-gfs": "fresh"
+ },
+ "reasons": {
+  "wind-gfs": "failed the consumer contract"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

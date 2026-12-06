@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "product": "hgt500-gfs",
+ "title": "GFS 500 hPa geopotential height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-06T16:40:04Z",
+ "updated": "2026-12-06T16:40:04Z",
+ "hour": "2026-12-06T16:00:00Z",
+ "modelRun": "2026-12-06T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-06T16:00:00Z"
+ ],
+ "files": {
+  "hgt500-gfs.json": {
+   "bytes": 5199718,
+   "sha256": "d0eecb32df01f0d43b45c819fa292691e0e3d0a5fb69418942957ea867141c1e"
+  },
+  "hgt500-gfs.v20261206T1500Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261206T1600Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261206T1700Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261206T1800Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261206T1900Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261206T2000Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261206T2100Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261206T2200Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261206T2300Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0000Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0100Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0200Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0300Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0400Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0500Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0600Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0700Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0800Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T0900Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1000Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1100Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1200Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1300Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1400Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1500Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1600Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1700Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1800Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T1900Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T2000Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T2100Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T2200Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261207T2300Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0000Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0100Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0200Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0300Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0400Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0500Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0600Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0700Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0800Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T0900Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T1000Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T1100Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T1200Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T1300Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T1400Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T1500Z.json": {
+   "bytes": 5191398
+  },
+  "hgt500-gfs.v20261208T1600Z.json": {
+   "bytes": 5191398
+  }
+ }
+}
