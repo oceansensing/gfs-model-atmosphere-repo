@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "wspd-gfs",
+ "title": "GFS 10 m wind speed",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T15:30:04Z",
+ "updated": "2026-12-12T14:31:20Z",
+ "hour": "2026-12-12T15:00:00Z",
+ "modelRun": "2026-12-12T06:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-12T15:00:00Z"
+ ],
+ "files": {
+  "wspd-gfs.json": {
+   "bytes": 5227069,
+   "sha256": "2eadd002ee695516cca7a1244f191b838e65ad52375ae87de6732e689cd1a516"
+  },
+  "wspd-gfs.v20261212T1500Z.json": {
+   "bytes": 5218894
+  }
+ }
+}

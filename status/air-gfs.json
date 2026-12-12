@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "air-gfs",
+ "title": "GFS 2 m air temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T15:30:04Z",
+ "updated": "2026-12-12T14:31:20Z",
+ "hour": "2026-12-12T15:00:00Z",
+ "modelRun": "2026-12-12T06:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-12T15:00:00Z"
+ ],
+ "files": {
+  "air-gfs.json": {
+   "bytes": 5311456,
+   "sha256": "2fee4241dbc04cb45fdf39ad14d428bd452e95069c5b73d4a012d90f873bc242"
+  },
+  "air-gfs.v20261212T1500Z.json": {
+   "bytes": 5303343
+  }
+ }
+}
