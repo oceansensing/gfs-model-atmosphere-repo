@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "prate-gfs",
+ "title": "GFS precipitation rate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T21:29:46Z",
+ "updated": "2026-12-19T21:29:46Z",
+ "hour": "2026-12-19T21:00:00Z",
+ "modelRun": "2026-12-19T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-19T21:00:00Z"
+ ],
+ "files": {
+  "prate-gfs.json": {
+   "bytes": 4576785,
+   "sha256": "8d2aac71c456b4acfeb6c02b951f012b2fe71727c3b8eec3a6ed2c3b0887ea1a"
+  },
+  "prate-gfs.v20261219T2000Z.json": {
+   "bytes": 4571573
+  },
+  "prate-gfs.v20261219T2100Z.json": {
+   "bytes": 4568537
+  },
+  "prate-gfs.v20261221T2100Z.json": {
+   "bytes": 4584564
+  }
+ }
+}

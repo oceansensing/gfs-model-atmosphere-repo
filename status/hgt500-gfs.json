@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "hgt500-gfs",
+ "title": "GFS 500 hPa geopotential height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T21:29:46Z",
+ "updated": "2026-12-19T21:29:46Z",
+ "hour": "2026-12-19T21:00:00Z",
+ "modelRun": "2026-12-19T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-19T21:00:00Z"
+ ],
+ "files": {
+  "hgt500-gfs.json": {
+   "bytes": 5199718,
+   "sha256": "7018abff323130c55fe5d6528b616ff196bfc691035230ba27351cb20df8627f"
+  },
+  "hgt500-gfs.v20261219T2000Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261219T2100Z.json": {
+   "bytes": 5191397
+  },
+  "hgt500-gfs.v20261221T2100Z.json": {
+   "bytes": 5191398
+  }
+ }
+}

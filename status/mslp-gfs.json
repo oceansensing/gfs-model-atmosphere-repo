@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "mslp-gfs",
+ "title": "GFS sea-level pressure",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T21:29:46Z",
+ "updated": "2026-12-19T21:29:46Z",
+ "hour": "2026-12-19T21:00:00Z",
+ "modelRun": "2026-12-19T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-19T21:00:00Z"
+ ],
+ "files": {
+  "mslp-gfs.json": {
+   "bytes": 7033590,
+   "sha256": "47ceb5ae1c11015f0c3719db76de375b4e13ee5e9437810d4e3ff46bb0ec2a7d"
+  },
+  "mslp-gfs.v20261219T2000Z.json": {
+   "bytes": 7024944
+  },
+  "mslp-gfs.v20261219T2100Z.json": {
+   "bytes": 7025415
+  },
+  "mslp-gfs.v20261221T2100Z.json": {
+   "bytes": 7019787
+  }
+ }
+}
