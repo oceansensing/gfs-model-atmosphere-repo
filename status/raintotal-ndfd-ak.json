@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "product": "raintotal-ndfd-ak",
+ "title": "Rain and melted snow forecast, next 6 hours to 3 days, Alaska (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:30:24Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T15:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "raintotal-ndfd-ak-12h.json": {
+   "bytes": 2780660
+  },
+  "raintotal-ndfd-ak-18h.json": {
+   "bytes": 2803248
+  },
+  "raintotal-ndfd-ak-24h.json": {
+   "bytes": 2832287
+  },
+  "raintotal-ndfd-ak-30h.json": {
+   "bytes": 2863915
+  },
+  "raintotal-ndfd-ak-36h.json": {
+   "bytes": 2889100
+  },
+  "raintotal-ndfd-ak-42h.json": {
+   "bytes": 2909283
+  },
+  "raintotal-ndfd-ak-48h.json": {
+   "bytes": 2923965
+  },
+  "raintotal-ndfd-ak-54h.json": {
+   "bytes": 2938965
+  },
+  "raintotal-ndfd-ak-60h.json": {
+   "bytes": 2950377
+  },
+  "raintotal-ndfd-ak-6h.json": {
+   "bytes": 2764447
+  },
+  "raintotal-ndfd-ak.coverage.json": {
+   "bytes": 61646
+  },
+  "raintotal-ndfd-ak.json": {
+   "bytes": 2956231,
+   "sha256": "c719970e737e160f7525fa431df12900221e69e4fb08d34b6cb3b1a961c5bdc6"
+  }
+ },
+ "health": {
+  "raintotal-ndfd-ak": {
+   "root": "raintotal-ndfd-ak.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

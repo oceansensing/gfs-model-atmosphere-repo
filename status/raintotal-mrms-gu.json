@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "product": "raintotal-mrms-gu",
+ "title": "Rain that fell, last 1 to 72 hours, Guam (NOAA MRMS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:30:16Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T15:00:00Z",
+ "modelRun": null,
+ "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+ "hours": [
+  "2026-12-26T15:00:00Z"
+ ],
+ "files": {
+  "raintotal-mrms-gu-12h.json": {
+   "bytes": 24449
+  },
+  "raintotal-mrms-gu-1h.json": {
+   "bytes": 24431
+  },
+  "raintotal-mrms-gu-3h.json": {
+   "bytes": 24442
+  },
+  "raintotal-mrms-gu-48h.json": {
+   "bytes": 35937
+  },
+  "raintotal-mrms-gu-6h.json": {
+   "bytes": 24444
+  },
+  "raintotal-mrms-gu-72h.json": {
+   "bytes": 37571
+  },
+  "raintotal-mrms-gu.coverage.json": {
+   "bytes": 1173
+  },
+  "raintotal-mrms-gu.json": {
+   "bytes": 30389,
+   "sha256": "3a166ef0b78f25210f35d6463dde31631cb0f67a6933a786d75d5844eb10f748"
+  }
+ },
+ "health": {
+  "raintotal-mrms-gu": {
+   "root": "raintotal-mrms-gu.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

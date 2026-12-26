@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "product": "raintotal-mrms-ak",
+ "title": "Rain and melted snow that fell, last 1 to 72 hours, Alaska (NOAA MRMS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:30:05Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T15:00:00Z",
+ "modelRun": null,
+ "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+ "hours": [
+  "2026-12-26T15:00:00Z"
+ ],
+ "files": {
+  "raintotal-mrms-ak-12h.json": {
+   "bytes": 1235868
+  },
+  "raintotal-mrms-ak-1h.json": {
+   "bytes": 1116975
+  },
+  "raintotal-mrms-ak-3h.json": {
+   "bytes": 1148827
+  },
+  "raintotal-mrms-ak-48h.json": {
+   "bytes": 1455151
+  },
+  "raintotal-mrms-ak-6h.json": {
+   "bytes": 1183661
+  },
+  "raintotal-mrms-ak-72h.json": {
+   "bytes": 1635184
+  },
+  "raintotal-mrms-ak.coverage.json": {
+   "bytes": 43466
+  },
+  "raintotal-mrms-ak.json": {
+   "bytes": 1306038,
+   "sha256": "8425c2244bf82a61dbfba5007cd86cd8f61864b879a92dbebb4b7c6200c6d91a"
+  }
+ },
+ "health": {
+  "raintotal-mrms-ak": {
+   "root": "raintotal-mrms-ak.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

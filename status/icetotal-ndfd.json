@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "product": "icetotal-ndfd",
+ "title": "Ice from freezing rain, forecast, next 6 hours to 3 days (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:30:05Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T16:30:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "icetotal-ndfd-12h.json": {
+   "bytes": 553827
+  },
+  "icetotal-ndfd-18h.json": {
+   "bytes": 553827
+  },
+  "icetotal-ndfd-24h.json": {
+   "bytes": 553832
+  },
+  "icetotal-ndfd-30h.json": {
+   "bytes": 553832
+  },
+  "icetotal-ndfd-36h.json": {
+   "bytes": 553832
+  },
+  "icetotal-ndfd-42h.json": {
+   "bytes": 553834
+  },
+  "icetotal-ndfd-48h.json": {
+   "bytes": 553887
+  },
+  "icetotal-ndfd-54h.json": {
+   "bytes": 553905
+  },
+  "icetotal-ndfd-60h.json": {
+   "bytes": 553959
+  },
+  "icetotal-ndfd-6h.json": {
+   "bytes": 553826
+  },
+  "icetotal-ndfd.coverage.json": {
+   "bytes": 335710
+  },
+  "icetotal-ndfd.json": {
+   "bytes": 556582,
+   "sha256": "9b00179aad9bafca694445add97a0e2d5fc18ddd364010a105b2950c39297db8"
+  }
+ },
+ "health": {
+  "icetotal-ndfd": {
+   "root": "icetotal-ndfd.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ },
+ "tiles": {
+  "tiles-icetotal-ndfd": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-12h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-18h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-24h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-30h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-36h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-42h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-48h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-54h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-60h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-icetotal-ndfd-6h": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

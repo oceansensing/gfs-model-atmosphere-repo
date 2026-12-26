@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "product": "raintotal-mrms",
+ "title": "Rain and melted snow that fell, last 1 to 72 hours (NOAA MRMS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:29:41Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T15:00:00Z",
+ "modelRun": null,
+ "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+ "hours": [
+  "2026-12-26T15:00:00Z"
+ ],
+ "files": {
+  "raintotal-mrms-12h.json": {
+   "bytes": 565944
+  },
+  "raintotal-mrms-1h.json": {
+   "bytes": 540426
+  },
+  "raintotal-mrms-3h.json": {
+   "bytes": 545546
+  },
+  "raintotal-mrms-48h.json": {
+   "bytes": 690221
+  },
+  "raintotal-mrms-6h.json": {
+   "bytes": 551774
+  },
+  "raintotal-mrms-72h.json": {
+   "bytes": 742191
+  },
+  "raintotal-mrms.coverage.json": {
+   "bytes": 491421
+  },
+  "raintotal-mrms.json": {
+   "bytes": 606464,
+   "sha256": "1933c8548dc44cbffb8d9f78188d73c326ad7b2d1bd164f9a6e2ffe4cff397a3"
+  }
+ },
+ "health": {
+  "raintotal-mrms": {
+   "root": "raintotal-mrms.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ },
+ "tiles": {
+  "tiles-raintotal-mrms": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-12h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-1h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-3h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-48h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-72h": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

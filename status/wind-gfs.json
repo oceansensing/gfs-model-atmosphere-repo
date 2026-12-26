@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "product": "wind-gfs",
+ "title": "GFS 10 m wind",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:29:41Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T16:00:00Z",
+ "modelRun": "2026-12-26T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-26T16:00:00Z"
+ ],
+ "files": {
+  "wind-gfs.json": {
+   "bytes": 9147052,
+   "sha256": "d9e9c299881718a91e5f93f6a6a60d1abee31fa1a778760cf9f8ac312256ee00"
+  },
+  "wind-gfs.v20261226T1600Z.json": {
+   "bytes": 9130680
+  },
+  "wind-gfs.v20261226T1700Z.json": {
+   "bytes": 9125842
+  },
+  "wind-gfs.v20261226T1800Z.json": {
+   "bytes": 9120252
+  },
+  "wind-gfs.v20261226T1900Z.json": {
+   "bytes": 9114000
+  },
+  "wind-gfs.v20261226T2000Z.json": {
+   "bytes": 9107814
+  },
+  "wind-gfs.v20261226T2100Z.json": {
+   "bytes": 9099229
+  },
+  "wind-gfs.v20261226T2200Z.json": {
+   "bytes": 9090449
+  },
+  "wind-gfs.v20261226T2300Z.json": {
+   "bytes": 9085248
+  },
+  "wind-gfs.v20261227T0000Z.json": {
+   "bytes": 9082187
+  },
+  "wind-gfs.v20261227T0100Z.json": {
+   "bytes": 9075335
+  },
+  "wind-gfs.v20261227T0200Z.json": {
+   "bytes": 9068069
+  },
+  "wind-gfs.v20261227T0300Z.json": {
+   "bytes": 9064340
+  },
+  "wind-gfs.v20261227T0400Z.json": {
+   "bytes": 9059001
+  },
+  "wind-gfs.v20261227T0500Z.json": {
+   "bytes": 9056118
+  },
+  "wind-gfs.v20261227T0600Z.json": {
+   "bytes": 9056111
+  },
+  "wind-gfs.v20261227T0700Z.json": {
+   "bytes": 9058565
+  },
+  "wind-gfs.v20261227T0800Z.json": {
+   "bytes": 9059081
+  },
+  "wind-gfs.v20261227T0900Z.json": {
+   "bytes": 9060349
+  },
+  "wind-gfs.v20261227T1000Z.json": {
+   "bytes": 9061444
+  },
+  "wind-gfs.v20261227T1100Z.json": {
+   "bytes": 9065391
+  },
+  "wind-gfs.v20261227T1200Z.json": {
+   "bytes": 9069061
+  },
+  "wind-gfs.v20261227T1300Z.json": {
+   "bytes": 9071817
+  },
+  "wind-gfs.v20261227T1400Z.json": {
+   "bytes": 9072719
+  },
+  "wind-gfs.v20261227T1500Z.json": {
+   "bytes": 9073546
+  },
+  "wind-gfs.v20261227T1600Z.json": {
+   "bytes": 9070663
+  },
+  "wind-gfs.v20261227T1700Z.json": {
+   "bytes": 9066553
+  },
+  "wind-gfs.v20261227T1800Z.json": {
+   "bytes": 9062196
+  },
+  "wind-gfs.v20261227T1900Z.json": {
+   "bytes": 9062891
+  },
+  "wind-gfs.v20261227T2000Z.json": {
+   "bytes": 9063847
+  },
+  "wind-gfs.v20261227T2100Z.json": {
+   "bytes": 9059029
+  },
+  "wind-gfs.v20261227T2200Z.json": {
+   "bytes": 9055502
+  },
+  "wind-gfs.v20261227T2300Z.json": {
+   "bytes": 9055054
+  },
+  "wind-gfs.v20261228T0000Z.json": {
+   "bytes": 9055626
+  },
+  "wind-gfs.v20261228T0100Z.json": {
+   "bytes": 9055178
+  },
+  "wind-gfs.v20261228T0200Z.json": {
+   "bytes": 9054113
+  },
+  "wind-gfs.v20261228T0300Z.json": {
+   "bytes": 9058398
+  },
+  "wind-gfs.v20261228T0400Z.json": {
+   "bytes": 9061830
+  },
+  "wind-gfs.v20261228T0500Z.json": {
+   "bytes": 9067752
+  },
+  "wind-gfs.v20261228T0600Z.json": {
+   "bytes": 9074362
+  },
+  "wind-gfs.v20261228T0700Z.json": {
+   "bytes": 9080774
+  },
+  "wind-gfs.v20261228T0800Z.json": {
+   "bytes": 9082751
+  },
+  "wind-gfs.v20261228T0900Z.json": {
+   "bytes": 9085220
+  },
+  "wind-gfs.v20261228T1000Z.json": {
+   "bytes": 9087080
+  },
+  "wind-gfs.v20261228T1100Z.json": {
+   "bytes": 9091237
+  },
+  "wind-gfs.v20261228T1200Z.json": {
+   "bytes": 9094256
+  },
+  "wind-gfs.v20261228T1300Z.json": {
+   "bytes": 9098163
+  },
+  "wind-gfs.v20261228T1400Z.json": {
+   "bytes": 9100382
+  },
+  "wind-gfs.v20261228T1500Z.json": {
+   "bytes": 9098261
+  },
+  "wind-gfs.v20261228T1600Z.json": {
+   "bytes": 9097209
+  }
+ }
+}

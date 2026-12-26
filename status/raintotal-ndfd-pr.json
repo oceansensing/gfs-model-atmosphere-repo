@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "product": "raintotal-ndfd-pr",
+ "title": "Rain forecast, next 6 hours to 7 days, Puerto Rico and the U.S. Virgin Islands (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:29:55Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T15:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "raintotal-ndfd-pr-114h.json": {
+   "bytes": 400627
+  },
+  "raintotal-ndfd-pr-12h.json": {
+   "bytes": 296196
+  },
+  "raintotal-ndfd-pr-138h.json": {
+   "bytes": 400627
+  },
+  "raintotal-ndfd-pr-162h.json": {
+   "bytes": 400627
+  },
+  "raintotal-ndfd-pr-18h.json": {
+   "bytes": 302572
+  },
+  "raintotal-ndfd-pr-24h.json": {
+   "bytes": 314290
+  },
+  "raintotal-ndfd-pr-30h.json": {
+   "bytes": 360009
+  },
+  "raintotal-ndfd-pr-36h.json": {
+   "bytes": 370432
+  },
+  "raintotal-ndfd-pr-42h.json": {
+   "bytes": 380271
+  },
+  "raintotal-ndfd-pr-48h.json": {
+   "bytes": 388858
+  },
+  "raintotal-ndfd-pr-54h.json": {
+   "bytes": 393763
+  },
+  "raintotal-ndfd-pr-60h.json": {
+   "bytes": 396230
+  },
+  "raintotal-ndfd-pr-6h.json": {
+   "bytes": 283781
+  },
+  "raintotal-ndfd-pr-90h.json": {
+   "bytes": 400627
+  },
+  "raintotal-ndfd-pr.coverage.json": {
+   "bytes": 8218
+  },
+  "raintotal-ndfd-pr.json": {
+   "bytes": 401194,
+   "sha256": "db53f6fce262e9ed9722a9ae170780ba738d8c3aabc52c542308685c1ed94e68"
+  }
+ },
+ "health": {
+  "raintotal-ndfd-pr": {
+   "root": "raintotal-ndfd-pr.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "NWS's Weather Prediction Center",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

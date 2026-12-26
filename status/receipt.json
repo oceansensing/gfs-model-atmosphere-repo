@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T16:35:07Z",
+ "mode": "full",
+ "fates": {
+  "wind-gfs": "fresh",
+  "wspd-gfs": "fresh",
+  "air-gfs": "fresh",
+  "air850-gfs": "fresh",
+  "mslp-gfs": "fresh",
+  "hgt500-gfs": "fresh",
+  "cloud-gfs": "fresh",
+  "prate-gfs": "fresh",
+  "raintotal-mrms": "fresh",
+  "raintotal-ndfd": "fresh",
+  "snowtotal-ndfd": "fresh",
+  "icetotal-ndfd": "fresh",
+  "snowtotal-nohrsc": "fresh",
+  "raintotal-mrms-pr": "fresh",
+  "raintotal-ndfd-pr": "fresh",
+  "raintotal-ndfd-hi": "fresh",
+  "snowtotal-ndfd-hi": "fresh",
+  "raintotal-mrms-ak": "fresh",
+  "raintotal-ndfd-ak": "fresh",
+  "snowtotal-ndfd-ak": "fresh",
+  "raintotal-mrms-gu": "fresh"
+ },
+ "reasons": {},
+ "built": {
+  "raintotal-mrms-tiles": true
+ },
+ "withheld": {
+  "raintotal-mrms": {},
+  "raintotal-ndfd": {},
+  "snowtotal-ndfd": {},
+  "icetotal-ndfd": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "raintotal-mrms": "v1-raintotal-mrms-20261226T150000Z",
+  "raintotal-ndfd": "v1-raintotal-ndfd-20261226T180000Z-20261226T163000Z",
+  "snowtotal-ndfd": "v1-snowtotal-ndfd-20261226T180000Z-20261226T163000Z",
+  "icetotal-ndfd": "v1-icetotal-ndfd-20261226T180000Z-20261226T163000Z"
+ }
+}

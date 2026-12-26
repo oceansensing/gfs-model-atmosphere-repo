@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "product": "snowtotal-ndfd-ak",
+ "title": "Snow forecast, next 6 hours to 3 days, Alaska (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:30:28Z",
+ "updated": "2026-12-26T15:31:52Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T15:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "snowtotal-ndfd-ak-12h.json": {
+   "bytes": 2774587
+  },
+  "snowtotal-ndfd-ak-18h.json": {
+   "bytes": 2796063
+  },
+  "snowtotal-ndfd-ak-24h.json": {
+   "bytes": 2820532
+  },
+  "snowtotal-ndfd-ak-30h.json": {
+   "bytes": 2847380
+  },
+  "snowtotal-ndfd-ak-36h.json": {
+   "bytes": 2864801
+  },
+  "snowtotal-ndfd-ak-42h.json": {
+   "bytes": 2875961
+  },
+  "snowtotal-ndfd-ak-48h.json": {
+   "bytes": 2885882
+  },
+  "snowtotal-ndfd-ak-54h.json": {
+   "bytes": 2896910
+  },
+  "snowtotal-ndfd-ak-60h.json": {
+   "bytes": 2899175
+  },
+  "snowtotal-ndfd-ak-6h.json": {
+   "bytes": 2741835
+  },
+  "snowtotal-ndfd-ak.coverage.json": {
+   "bytes": 61646
+  },
+  "snowtotal-ndfd-ak.json": {
+   "bytes": 2902866,
+   "sha256": "df46545590b8b1a67de0c3bdd79eb900838bb3902843bb93b70942e87dcfede5"
+  }
+ },
+ "health": {
+  "snowtotal-ndfd-ak": {
+   "root": "snowtotal-ndfd-ak.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

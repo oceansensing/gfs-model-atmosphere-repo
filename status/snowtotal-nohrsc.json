@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "product": "snowtotal-nohrsc",
+ "title": "Snow that fell, last 6 to 72 hours and this season (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:29:41Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T12:00:00Z",
+ "modelRun": null,
+ "source": "National Weather Service, National Gridded Snowfall Analysis",
+ "hours": [
+  "2026-12-26T12:00:00Z"
+ ],
+ "files": {
+  "snowtotal-nohrsc-48h.json": {
+   "bytes": 4928471
+  },
+  "snowtotal-nohrsc-6h.json": {
+   "bytes": 4844206
+  },
+  "snowtotal-nohrsc-72h.json": {
+   "bytes": 4968486
+  },
+  "snowtotal-nohrsc-season.json": {
+   "bytes": 5362956
+  },
+  "snowtotal-nohrsc.coverage.json": {
+   "bytes": 105875
+  },
+  "snowtotal-nohrsc.json": {
+   "bytes": 4876890,
+   "sha256": "e41dd647c02a4e40c29bde7a96d26858a49f1281d1a5a16b75d25de2ebc562cb"
+  }
+ },
+ "health": {
+  "snowtotal-nohrsc": {
+   "root": "snowtotal-nohrsc.json",
+   "servers": [
+    {
+     "name": "NWS's snowfall analysis",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

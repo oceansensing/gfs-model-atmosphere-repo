@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "product": "air-gfs",
+ "title": "GFS 2 m air temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:29:41Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T16:00:00Z",
+ "modelRun": "2026-12-26T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2026-12-26T16:00:00Z"
+ ],
+ "files": {
+  "air-gfs.json": {
+   "bytes": 5300512,
+   "sha256": "a624a22c3d451f2b6a15b12aba3384ed2d63d36eae58e5745b1a574640f46e34"
+  },
+  "air-gfs.v20261226T1600Z.json": {
+   "bytes": 5292399
+  },
+  "air-gfs.v20261226T1700Z.json": {
+   "bytes": 5290889
+  },
+  "air-gfs.v20261226T1800Z.json": {
+   "bytes": 5289612
+  },
+  "air-gfs.v20261226T1900Z.json": {
+   "bytes": 5288957
+  },
+  "air-gfs.v20261226T2000Z.json": {
+   "bytes": 5288650
+  },
+  "air-gfs.v20261226T2100Z.json": {
+   "bytes": 5288139
+  },
+  "air-gfs.v20261226T2200Z.json": {
+   "bytes": 5287939
+  },
+  "air-gfs.v20261226T2300Z.json": {
+   "bytes": 5288407
+  },
+  "air-gfs.v20261227T0000Z.json": {
+   "bytes": 5288215
+  },
+  "air-gfs.v20261227T0100Z.json": {
+   "bytes": 5287345
+  },
+  "air-gfs.v20261227T0200Z.json": {
+   "bytes": 5286126
+  },
+  "air-gfs.v20261227T0300Z.json": {
+   "bytes": 5283708
+  },
+  "air-gfs.v20261227T0400Z.json": {
+   "bytes": 5281174
+  },
+  "air-gfs.v20261227T0500Z.json": {
+   "bytes": 5278574
+  },
+  "air-gfs.v20261227T0600Z.json": {
+   "bytes": 5276891
+  },
+  "air-gfs.v20261227T0700Z.json": {
+   "bytes": 5275955
+  },
+  "air-gfs.v20261227T0800Z.json": {
+   "bytes": 5276959
+  },
+  "air-gfs.v20261227T0900Z.json": {
+   "bytes": 5279609
+  },
+  "air-gfs.v20261227T1000Z.json": {
+   "bytes": 5281540
+  },
+  "air-gfs.v20261227T1100Z.json": {
+   "bytes": 5283994
+  },
+  "air-gfs.v20261227T1200Z.json": {
+   "bytes": 5285037
+  },
+  "air-gfs.v20261227T1300Z.json": {
+   "bytes": 5285845
+  },
+  "air-gfs.v20261227T1400Z.json": {
+   "bytes": 5285433
+  },
+  "air-gfs.v20261227T1500Z.json": {
+   "bytes": 5284380
+  },
+  "air-gfs.v20261227T1600Z.json": {
+   "bytes": 5283473
+  },
+  "air-gfs.v20261227T1700Z.json": {
+   "bytes": 5281726
+  },
+  "air-gfs.v20261227T1800Z.json": {
+   "bytes": 5280551
+  },
+  "air-gfs.v20261227T1900Z.json": {
+   "bytes": 5279596
+  },
+  "air-gfs.v20261227T2000Z.json": {
+   "bytes": 5278842
+  },
+  "air-gfs.v20261227T2100Z.json": {
+   "bytes": 5279219
+  },
+  "air-gfs.v20261227T2200Z.json": {
+   "bytes": 5279838
+  },
+  "air-gfs.v20261227T2300Z.json": {
+   "bytes": 5280631
+  },
+  "air-gfs.v20261228T0000Z.json": {
+   "bytes": 5281051
+  },
+  "air-gfs.v20261228T0100Z.json": {
+   "bytes": 5280985
+  },
+  "air-gfs.v20261228T0200Z.json": {
+   "bytes": 5280305
+  },
+  "air-gfs.v20261228T0300Z.json": {
+   "bytes": 5279834
+  },
+  "air-gfs.v20261228T0400Z.json": {
+   "bytes": 5279099
+  },
+  "air-gfs.v20261228T0500Z.json": {
+   "bytes": 5277938
+  },
+  "air-gfs.v20261228T0600Z.json": {
+   "bytes": 5276586
+  },
+  "air-gfs.v20261228T0700Z.json": {
+   "bytes": 5275886
+  },
+  "air-gfs.v20261228T0800Z.json": {
+   "bytes": 5277796
+  },
+  "air-gfs.v20261228T0900Z.json": {
+   "bytes": 5278955
+  },
+  "air-gfs.v20261228T1000Z.json": {
+   "bytes": 5280458
+  },
+  "air-gfs.v20261228T1100Z.json": {
+   "bytes": 5282943
+  },
+  "air-gfs.v20261228T1200Z.json": {
+   "bytes": 5285186
+  },
+  "air-gfs.v20261228T1300Z.json": {
+   "bytes": 5286229
+  },
+  "air-gfs.v20261228T1400Z.json": {
+   "bytes": 5286324
+  },
+  "air-gfs.v20261228T1500Z.json": {
+   "bytes": 5285724
+  },
+  "air-gfs.v20261228T1600Z.json": {
+   "bytes": 5284121
+  }
+ }
+}

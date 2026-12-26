@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "product": "snowtotal-ndfd",
+ "title": "Snow forecast, next 6 hours to 3 days (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:29:58Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T16:30:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "snowtotal-ndfd-12h.json": {
+   "bytes": 543004
+  },
+  "snowtotal-ndfd-18h.json": {
+   "bytes": 544592
+  },
+  "snowtotal-ndfd-24h.json": {
+   "bytes": 545937
+  },
+  "snowtotal-ndfd-30h.json": {
+   "bytes": 546547
+  },
+  "snowtotal-ndfd-36h.json": {
+   "bytes": 547008
+  },
+  "snowtotal-ndfd-42h.json": {
+   "bytes": 547961
+  },
+  "snowtotal-ndfd-48h.json": {
+   "bytes": 549702
+  },
+  "snowtotal-ndfd-54h.json": {
+   "bytes": 551258
+  },
+  "snowtotal-ndfd-60h.json": {
+   "bytes": 553124
+  },
+  "snowtotal-ndfd-6h.json": {
+   "bytes": 541128
+  },
+  "snowtotal-ndfd.coverage.json": {
+   "bytes": 335095
+  },
+  "snowtotal-ndfd.json": {
+   "bytes": 556121,
+   "sha256": "a7a6929ea1ee7834baa2030ea9f124a35b2bf21c6cd6c1bea78bcf06fde9d117"
+  }
+ },
+ "health": {
+  "snowtotal-ndfd": {
+   "root": "snowtotal-ndfd.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ },
+ "tiles": {
+  "tiles-snowtotal-ndfd": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-12h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-18h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-24h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-30h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-36h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-42h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-48h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-54h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-60h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-snowtotal-ndfd-6h": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

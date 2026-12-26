@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "product": "raintotal-ndfd",
+ "title": "Rain and melted snow forecast, next 6 hours to 7 days (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T16:35:07Z",
+ "began": "2026-12-26T16:29:41Z",
+ "updated": "2026-12-26T16:35:07Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T16:30:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "raintotal-ndfd-114h.json": {
+   "bytes": 609251
+  },
+  "raintotal-ndfd-12h.json": {
+   "bytes": 552752
+  },
+  "raintotal-ndfd-138h.json": {
+   "bytes": 617243
+  },
+  "raintotal-ndfd-162h.json": {
+   "bytes": 623966
+  },
+  "raintotal-ndfd-18h.json": {
+   "bytes": 559077
+  },
+  "raintotal-ndfd-24h.json": {
+   "bytes": 565766
+  },
+  "raintotal-ndfd-30h.json": {
+   "bytes": 573023
+  },
+  "raintotal-ndfd-36h.json": {
+   "bytes": 577707
+  },
+  "raintotal-ndfd-42h.json": {
+   "bytes": 583330
+  },
+  "raintotal-ndfd-48h.json": {
+   "bytes": 590253
+  },
+  "raintotal-ndfd-54h.json": {
+   "bytes": 594484
+  },
+  "raintotal-ndfd-60h.json": {
+   "bytes": 597033
+  },
+  "raintotal-ndfd-6h.json": {
+   "bytes": 546814
+  },
+  "raintotal-ndfd-90h.json": {
+   "bytes": 601196
+  },
+  "raintotal-ndfd.coverage.json": {
+   "bytes": 335095
+  },
+  "raintotal-ndfd.json": {
+   "bytes": 600733,
+   "sha256": "4e981674d65e05cdb315dc15fc256ebd0113a5b323e5606fe507816fbcdb8c9b"
+  }
+ },
+ "health": {
+  "raintotal-ndfd": {
+   "root": "raintotal-ndfd.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "NWS's Weather Prediction Center",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ },
+ "tiles": {
+  "tiles-raintotal-ndfd": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-114h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-12h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-138h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-162h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-18h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-24h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-30h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-36h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-42h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-48h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-54h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-60h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-6h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-raintotal-ndfd-90h": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

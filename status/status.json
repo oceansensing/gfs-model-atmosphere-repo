@@ -1,0 +1,649 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T16:35:07Z",
+ "mode": "full",
+ "run": {
+  "id": "51975379789",
+  "url": "https://github.com/oceansensing/gfs-model-atmosphere-repo/actions/runs/51975379789"
+ },
+ "schedule": {
+  "crons": [
+   "25 * * * *"
+  ],
+  "longestGapHours": 1.0
+ },
+ "products": {
+  "wind-gfs": {
+   "title": "GFS 10 m wind",
+   "roots": [
+    "wind-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "wspd-gfs": {
+   "title": "GFS 10 m wind speed",
+   "roots": [
+    "wspd-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "air-gfs": {
+   "title": "GFS 2 m air temperature",
+   "roots": [
+    "air-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "air850-gfs": {
+   "title": "GFS 850 hPa air temperature",
+   "roots": [
+    "air850-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "mslp-gfs": {
+   "title": "GFS sea-level pressure",
+   "roots": [
+    "mslp-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "hgt500-gfs": {
+   "title": "GFS 500 hPa geopotential height",
+   "roots": [
+    "hgt500-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "cloud-gfs": {
+   "title": "GFS total cloud cover",
+   "roots": [
+    "cloud-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "prate-gfs": {
+   "title": "GFS precipitation rate",
+   "roots": [
+    "prate-gfs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T16:00:00Z",
+   "modelRun": "2026-12-26T12:00:00Z",
+   "source": "NOAA NCEP GFS",
+   "hours": [
+    "2026-12-26T16:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.59,
+   "nearestOffsetHours": 0.59
+  },
+  "raintotal-mrms": {
+   "title": "Rain and melted snow that fell, last 1 to 72 hours (NOAA MRMS)",
+   "roots": [
+    "raintotal-mrms.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T15:00:00Z",
+   "modelRun": null,
+   "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+   "hours": [
+    "2026-12-26T15:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.59,
+   "nearestOffsetHours": 1.59,
+   "health": {
+    "raintotal-mrms": {
+     "root": "raintotal-mrms.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-ndfd": {
+   "title": "Rain and melted snow forecast, next 6 hours to 7 days (NWS)",
+   "roots": [
+    "raintotal-ndfd.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T16:30:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "raintotal-ndfd": {
+     "root": "raintotal-ndfd.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      },
+      {
+       "name": "NWS's Weather Prediction Center",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "snowtotal-ndfd": {
+   "title": "Snow forecast, next 6 hours to 3 days (NWS)",
+   "roots": [
+    "snowtotal-ndfd.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T16:30:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "snowtotal-ndfd": {
+     "root": "snowtotal-ndfd.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "icetotal-ndfd": {
+   "title": "Ice from freezing rain, forecast, next 6 hours to 3 days (NWS)",
+   "roots": [
+    "icetotal-ndfd.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T16:30:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "icetotal-ndfd": {
+     "root": "icetotal-ndfd.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "snowtotal-nohrsc": {
+   "title": "Snow that fell, last 6 to 72 hours and this season (NWS)",
+   "roots": [
+    "snowtotal-nohrsc.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T12:00:00Z",
+   "modelRun": null,
+   "source": "National Weather Service, National Gridded Snowfall Analysis",
+   "hours": [
+    "2026-12-26T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 4.59,
+   "nearestOffsetHours": 4.59,
+   "health": {
+    "snowtotal-nohrsc": {
+     "root": "snowtotal-nohrsc.json",
+     "servers": [
+      {
+       "name": "NWS's snowfall analysis",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-mrms-pr": {
+   "title": "Rain that fell, last 1 to 72 hours, Puerto Rico and the U.S. Virgin Islands (NOAA MRMS)",
+   "roots": [
+    "raintotal-mrms-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T15:00:00Z",
+   "modelRun": null,
+   "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+   "hours": [
+    "2026-12-26T15:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.59,
+   "nearestOffsetHours": 1.59,
+   "health": {
+    "raintotal-mrms-pr": {
+     "root": "raintotal-mrms-pr.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-ndfd-pr": {
+   "title": "Rain forecast, next 6 hours to 7 days, Puerto Rico and the U.S. Virgin Islands (NWS)",
+   "roots": [
+    "raintotal-ndfd-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T15:00:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "raintotal-ndfd-pr": {
+     "root": "raintotal-ndfd-pr.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      },
+      {
+       "name": "NWS's Weather Prediction Center",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-ndfd-hi": {
+   "title": "Rain and melted snow forecast, next 6 hours to 3 days, Hawaii (NWS)",
+   "roots": [
+    "raintotal-ndfd-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T15:31:52Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T15:00:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "raintotal-ndfd-hi": {
+     "root": "raintotal-ndfd-hi.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "snowtotal-ndfd-hi": {
+   "title": "Snow forecast, next 6 hours to 3 days, Hawaii (NWS)",
+   "roots": [
+    "snowtotal-ndfd-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T15:31:52Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T15:00:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "snowtotal-ndfd-hi": {
+     "root": "snowtotal-ndfd-hi.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-mrms-ak": {
+   "title": "Rain and melted snow that fell, last 1 to 72 hours, Alaska (NOAA MRMS)",
+   "roots": [
+    "raintotal-mrms-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T15:00:00Z",
+   "modelRun": null,
+   "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+   "hours": [
+    "2026-12-26T15:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.59,
+   "nearestOffsetHours": 1.59,
+   "health": {
+    "raintotal-mrms-ak": {
+     "root": "raintotal-mrms-ak.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-ndfd-ak": {
+   "title": "Rain and melted snow forecast, next 6 hours to 3 days, Alaska (NWS)",
+   "roots": [
+    "raintotal-ndfd-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T15:00:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "raintotal-ndfd-ak": {
+     "root": "raintotal-ndfd-ak.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "snowtotal-ndfd-ak": {
+   "title": "Snow forecast, next 6 hours to 3 days, Alaska (NWS)",
+   "roots": [
+    "snowtotal-ndfd-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T15:31:52Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T15:00:00Z",
+   "source": "National Weather Service, National Digital Forecast Database",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.41,
+   "nearestOffsetHours": -1.41,
+   "health": {
+    "snowtotal-ndfd-ak": {
+     "root": "snowtotal-ndfd-ak.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-mrms-gu": {
+   "title": "Rain that fell, last 1 to 72 hours, Guam (NOAA MRMS)",
+   "roots": [
+    "raintotal-mrms-gu.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T16:35:07Z",
+   "updated": "2026-12-26T16:35:07Z",
+   "hour": "2026-12-26T15:00:00Z",
+   "modelRun": null,
+   "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+   "hours": [
+    "2026-12-26T15:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.59,
+   "nearestOffsetHours": 1.59,
+   "health": {
+    "raintotal-mrms-gu": {
+     "root": "raintotal-mrms-gu.json",
+     "servers": [
+      {
+       "name": "NOAA's cloud copy",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  }
+ }
+}
