@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "product": "snowtotal-nbm",
+ "title": "Snow forecast, next 6 hours to 7 days, around the United States (NOAA NBM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:23Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-03T00:00:00Z",
+ "modelRun": "2027-01-02T18:00:00Z",
+ "source": "NOAA, National Blend of Models (NBM)",
+ "hours": [
+  "2027-01-03T00:00:00Z"
+ ],
+ "files": {
+  "snowtotal-nbm-108h.json": {
+   "bytes": 4668938
+  },
+  "snowtotal-nbm-12h.json": {
+   "bytes": 4570071
+  },
+  "snowtotal-nbm-132h.json": {
+   "bytes": 4687561
+  },
+  "snowtotal-nbm-156h.json": {
+   "bytes": 4710466
+  },
+  "snowtotal-nbm-18h.json": {
+   "bytes": 4585648
+  },
+  "snowtotal-nbm-24h.json": {
+   "bytes": 4597156
+  },
+  "snowtotal-nbm-30h.json": {
+   "bytes": 4612967
+  },
+  "snowtotal-nbm-36h.json": {
+   "bytes": 4618246
+  },
+  "snowtotal-nbm-42h.json": {
+   "bytes": 4622119
+  },
+  "snowtotal-nbm-48h.json": {
+   "bytes": 4628376
+  },
+  "snowtotal-nbm-54h.json": {
+   "bytes": 4635921
+  },
+  "snowtotal-nbm-60h.json": {
+   "bytes": 4642744
+  },
+  "snowtotal-nbm-66h.json": {
+   "bytes": 4644810
+  },
+  "snowtotal-nbm-6h.json": {
+   "bytes": 4556822
+  },
+  "snowtotal-nbm-84h.json": {
+   "bytes": 4659048
+  },
+  "snowtotal-nbm.coverage.json": {
+   "bytes": 2516944
+  },
+  "snowtotal-nbm.json": {
+   "bytes": 4654419,
+   "sha256": "a704e13e80b31c5be378de66e43a9cf73f7142c1857685c84cb686cd2d217d59"
+  }
+ },
+ "health": {
+  "snowtotal-nbm": {
+   "root": "snowtotal-nbm.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

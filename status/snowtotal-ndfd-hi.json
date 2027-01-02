@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "product": "snowtotal-ndfd-hi",
+ "title": "Snow forecast, next 6 hours to 3 days, Hawaii (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:08Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-03T00:00:00Z",
+ "modelRun": "2027-01-02T20:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2027-01-03T00:00:00Z"
+ ],
+ "files": {
+  "snowtotal-ndfd-hi-12h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-18h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-24h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-30h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-36h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-42h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-48h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-54h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi-6h.json": {
+   "bytes": 379563
+  },
+  "snowtotal-ndfd-hi.coverage.json": {
+   "bytes": 8370
+  },
+  "snowtotal-ndfd-hi.json": {
+   "bytes": 381835,
+   "sha256": "9c15262f56bd398fb55db139e85cf21df3225d5abaaac034a0b30bdfa487fcb8"
+  }
+ },
+ "health": {
+  "snowtotal-ndfd-hi": {
+   "root": "snowtotal-ndfd-hi.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

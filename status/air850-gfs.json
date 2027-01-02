@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "air850-gfs",
+ "title": "GFS 850 hPa air temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T22:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2027-01-02T22:00:00Z"
+ ],
+ "files": {
+  "air850-gfs.json": {
+   "bytes": 5282487,
+   "sha256": "632371e228f2baf36fbdefee3e2ad07b5c3a539db6a1a8abe4ddc04d622879d2"
+  },
+  "air850-gfs.v20270102T2100Z.json": {
+   "bytes": 5274646
+  },
+  "air850-gfs.v20270102T2200Z.json": {
+   "bytes": 5274155
+  },
+  "air850-gfs.v20270104T2200Z.json": {
+   "bytes": 5284252
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T21:32:47Z",
+ "mode": "full",
+ "fates": {
+  "wind-gfs": "fresh",
+  "wspd-gfs": "fresh",
+  "jet-gfs": "fresh",
+  "air-gfs": "fresh",
+  "air850-gfs": "fresh",
+  "mslp-gfs": "fresh",
+  "hgt500-gfs": "fresh",
+  "cloud-gfs": "fresh",
+  "prate-gfs": "fresh",
+  "gust-gfs": "fresh",
+  "dew-gfs": "fresh",
+  "feels-gfs": "fresh",
+  "vis-gfs": "fresh",
+  "refc-gfs": "fresh",
+  "cape-gfs": "fresh",
+  "snod-gfs": "fresh",
+  "ptype-gfs": "fresh",
+  "cloudlow-gfs": "fresh",
+  "cloudmid-gfs": "fresh",
+  "cloudhigh-gfs": "fresh",
+  "pwat-gfs": "fresh",
+  "frz-gfs": "fresh",
+  "raintotal-mrms": "fresh",
+  "raintotal-ndfd": "fresh",
+  "snowtotal-ndfd": "fresh",
+  "icetotal-ndfd": "fresh",
+  "snowtotal-nohrsc": "fresh",
+  "raintotal-mrms-pr": "fresh",
+  "raintotal-ndfd-pr": "fresh",
+  "raintotal-ndfd-hi": "fresh",
+  "snowtotal-ndfd-hi": "fresh",
+  "raintotal-mrms-ak": "fresh",
+  "raintotal-ndfd-ak": "fresh",
+  "snowtotal-ndfd-ak": "fresh",
+  "raintotal-mrms-gu": "fresh",
+  "water-ahead": "fresh",
+  "flood-ahead": "fresh",
+  "flood-ahead-record": "carried",
+  "raintotal-nbm": "fresh",
+  "snowtotal-nbm": "fresh",
+  "snowtotal-nbm-fell": "fresh",
+  "snowtotal-nbm-ak-fell": "fresh"
+ },
+ "reasons": {
+  "flood-ahead-record": "not due: checked 3.9 h ago, runs every 6 h"
+ },
+ "built": {
+  "raintotal-mrms-tiles": true,
+  "raintotal-ndfd-tiles": true,
+  "snowtotal-ndfd-tiles": true,
+  "icetotal-ndfd-tiles": true
+ },
+ "withheld": {
+  "raintotal-mrms": {},
+  "raintotal-ndfd": {},
+  "snowtotal-ndfd": {},
+  "icetotal-ndfd": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "raintotal-mrms": "v1-raintotal-mrms-20270102T200000Z",
+  "raintotal-ndfd": "v1-raintotal-ndfd-20270103T000000Z-20270102T213000Z",
+  "snowtotal-ndfd": "v1-snowtotal-ndfd-20270103T000000Z-20270102T213000Z",
+  "icetotal-ndfd": "v1-icetotal-ndfd-20270103T000000Z-20270102T213000Z"
+ }
+}

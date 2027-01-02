@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "ptype-gfs",
+ "title": "GFS precipitation type",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T22:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2027-01-02T22:00:00Z"
+ ],
+ "files": {
+  "ptype-gfs.json": {
+   "bytes": 2088539,
+   "sha256": "d9879a2a495d06647587651793e5a7a392dab40ec8cec926b5bca61dd719c65b"
+  },
+  "ptype-gfs.v20270102T2100Z.json": {
+   "bytes": 2080257
+  },
+  "ptype-gfs.v20270102T2200Z.json": {
+   "bytes": 2080291
+  },
+  "ptype-gfs.v20270104T2200Z.json": {
+   "bytes": 2079529
+  }
+ }
+}

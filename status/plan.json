@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T21:30:20Z",
+ "mode": "full",
+ "products": {
+  "raintotal-mrms": {
+   "tile_key": "v1-raintotal-mrms-20270102T200000Z",
+   "held_key": "v1-raintotal-mrms-20270102T190000Z"
+  },
+  "raintotal-ndfd": {
+   "tile_key": "v1-raintotal-ndfd-20270103T000000Z-20270102T213000Z",
+   "held_key": "v1-raintotal-ndfd-20270102T180000Z-20270102T203000Z"
+  },
+  "snowtotal-ndfd": {
+   "tile_key": "v1-snowtotal-ndfd-20270103T000000Z-20270102T213000Z",
+   "held_key": "v1-snowtotal-ndfd-20270102T180000Z-20270102T203000Z"
+  },
+  "icetotal-ndfd": {
+   "tile_key": "v1-icetotal-ndfd-20270103T000000Z-20270102T213000Z",
+   "held_key": "v1-icetotal-ndfd-20270102T180000Z-20270102T193000Z"
+  }
+ }
+}

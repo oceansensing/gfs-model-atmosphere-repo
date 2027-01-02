@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "product": "raintotal-mrms",
+ "title": "Rain and melted snow that fell, last 1 hour to 7 days (NOAA MRMS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T20:00:00Z",
+ "modelRun": null,
+ "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+ "hours": [
+  "2027-01-02T20:00:00Z"
+ ],
+ "files": {
+  "raintotal-mrms-120h.json": {
+   "bytes": 725277
+  },
+  "raintotal-mrms-12h.json": {
+   "bytes": 564246
+  },
+  "raintotal-mrms-144h.json": {
+   "bytes": 751644
+  },
+  "raintotal-mrms-168h.json": {
+   "bytes": 772848
+  },
+  "raintotal-mrms-1h.json": {
+   "bytes": 539962
+  },
+  "raintotal-mrms-3h.json": {
+   "bytes": 545933
+  },
+  "raintotal-mrms-48h.json": {
+   "bytes": 638583
+  },
+  "raintotal-mrms-6h.json": {
+   "bytes": 551941
+  },
+  "raintotal-mrms-72h.json": {
+   "bytes": 675998
+  },
+  "raintotal-mrms-96h.json": {
+   "bytes": 703589
+  },
+  "raintotal-mrms.coverage.json": {
+   "bytes": 491424
+  },
+  "raintotal-mrms.json": {
+   "bytes": 594525,
+   "sha256": "de72664a4452986e7dfdd677a4895c1ad9c63c9280b9a475cb297487b760e7e2"
+  }
+ },
+ "health": {
+  "raintotal-mrms": {
+   "root": "raintotal-mrms.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ },
+ "tiles": {
+  "tiles-raintotal-mrms": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-120h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-12h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-144h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-168h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-1h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-3h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-48h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-72h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-raintotal-mrms-96h": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

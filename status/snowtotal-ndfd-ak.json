@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "product": "snowtotal-ndfd-ak",
+ "title": "Snow forecast, next 6 hours to 7 days, Alaska (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:43Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-03T00:00:00Z",
+ "modelRun": "2027-01-02T21:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2027-01-03T00:00:00Z"
+ ],
+ "files": {
+  "snowtotal-ndfd-ak-108h.json": {
+   "bytes": 2923543
+  },
+  "snowtotal-ndfd-ak-12h.json": {
+   "bytes": 2800447
+  },
+  "snowtotal-ndfd-ak-132h.json": {
+   "bytes": 2939565
+  },
+  "snowtotal-ndfd-ak-156h.json": {
+   "bytes": 2958866
+  },
+  "snowtotal-ndfd-ak-18h.json": {
+   "bytes": 2821494
+  },
+  "snowtotal-ndfd-ak-24h.json": {
+   "bytes": 2835679
+  },
+  "snowtotal-ndfd-ak-30h.json": {
+   "bytes": 2850026
+  },
+  "snowtotal-ndfd-ak-36h.json": {
+   "bytes": 2858169
+  },
+  "snowtotal-ndfd-ak-42h.json": {
+   "bytes": 2866956
+  },
+  "snowtotal-ndfd-ak-48h.json": {
+   "bytes": 2870344
+  },
+  "snowtotal-ndfd-ak-54h.json": {
+   "bytes": 2871393
+  },
+  "snowtotal-ndfd-ak-60h.json": {
+   "bytes": 2873612
+  },
+  "snowtotal-ndfd-ak-66h.json": {
+   "bytes": 2881630
+  },
+  "snowtotal-ndfd-ak-6h.json": {
+   "bytes": 2770022
+  },
+  "snowtotal-ndfd-ak-84h.json": {
+   "bytes": 2908423
+  },
+  "snowtotal-ndfd-ak.coverage.json": {
+   "bytes": 61646
+  },
+  "snowtotal-ndfd-ak.json": {
+   "bytes": 2897834,
+   "sha256": "b6555f9b2477b8a6d25c1e73f0a4e8e23fd1dc406d842cf29bec825ef1f7c5f3"
+  }
+ },
+ "health": {
+  "snowtotal-ndfd-ak": {
+   "root": "snowtotal-ndfd-ak.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "NOAA's National Blend of Models",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

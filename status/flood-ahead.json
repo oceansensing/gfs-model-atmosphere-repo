@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "flood-ahead",
+ "title": "Coastal flood forecast: each day's highest water at the tide stations, Maine to Texas, 5 days (NOAA STOFS-2D-Global)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:01Z",
+ "updated": "2027-01-02T19:33:54Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA, STOFS-2D-Global",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "flood-ahead.json": {
+   "bytes": 35505,
+   "sha256": "82b79ca6c668b4cf716120449cbaa1944879542d085ff3f23050c20309dca1e2"
+  }
+ }
+}

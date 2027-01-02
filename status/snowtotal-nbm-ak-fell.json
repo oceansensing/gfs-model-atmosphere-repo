@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "snowtotal-nbm-ak-fell",
+ "title": "Snow that fell, last 6 hours to 7 days, Alaska and around it (NOAA NBM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:35Z",
+ "updated": "2027-01-02T18:34:26Z",
+ "hour": "2027-01-02T18:00:00Z",
+ "modelRun": null,
+ "source": "NOAA, National Blend of Models (NBM)",
+ "hours": [
+  "2027-01-02T18:00:00Z"
+ ],
+ "files": {
+  "snowtotal-nbm-ak-fell-120h.json": {
+   "bytes": 2595099
+  },
+  "snowtotal-nbm-ak-fell-144h.json": {
+   "bytes": 2634383
+  },
+  "snowtotal-nbm-ak-fell-168h.json": {
+   "bytes": 2653370
+  },
+  "snowtotal-nbm-ak-fell-48h.json": {
+   "bytes": 2397368
+  },
+  "snowtotal-nbm-ak-fell-6h.json": {
+   "bytes": 2216136
+  },
+  "snowtotal-nbm-ak-fell-72h.json": {
+   "bytes": 2465335
+  },
+  "snowtotal-nbm-ak-fell-96h.json": {
+   "bytes": 2513468
+  },
+  "snowtotal-nbm-ak-fell.coverage.json": {
+   "bytes": 1668925
+  },
+  "snowtotal-nbm-ak-fell.json": {
+   "bytes": 2315836,
+   "sha256": "0bac9f08b2d21b9aa44977956d057969e0f34816718ed3908754b3c999f6c9de"
+  }
+ }
+}

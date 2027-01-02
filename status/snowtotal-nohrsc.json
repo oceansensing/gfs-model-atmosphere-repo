@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "product": "snowtotal-nohrsc",
+ "title": "Snow that fell, last 6 hours to 7 days and this season (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": null,
+ "source": "National Weather Service, National Gridded Snowfall Analysis",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "snowtotal-nohrsc-120h.json": {
+   "bytes": 5000040
+  },
+  "snowtotal-nohrsc-144h.json": {
+   "bytes": 5011031
+  },
+  "snowtotal-nohrsc-168h.json": {
+   "bytes": 5020370
+  },
+  "snowtotal-nohrsc-48h.json": {
+   "bytes": 4945771
+  },
+  "snowtotal-nohrsc-6h.json": {
+   "bytes": 4880569
+  },
+  "snowtotal-nohrsc-72h.json": {
+   "bytes": 4974112
+  },
+  "snowtotal-nohrsc-96h.json": {
+   "bytes": 4988295
+  },
+  "snowtotal-nohrsc-season.json": {
+   "bytes": 5392823
+  },
+  "snowtotal-nohrsc.coverage.json": {
+   "bytes": 105875
+  },
+  "snowtotal-nohrsc.json": {
+   "bytes": 4914151,
+   "sha256": "2ce5d39cd20e65c355d725468eb92eb6ca6c986d54dd459d9768f9ef7d01030e"
+  }
+ },
+ "health": {
+  "snowtotal-nohrsc": {
+   "root": "snowtotal-nohrsc.json",
+   "servers": [
+    {
+     "name": "NWS's snowfall analysis",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "product": "raintotal-mrms-pr",
+ "title": "Rain that fell, last 1 hour to 7 days, Puerto Rico and the U.S. Virgin Islands (NOAA MRMS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T20:00:00Z",
+ "modelRun": null,
+ "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+ "hours": [
+  "2027-01-02T20:00:00Z"
+ ],
+ "files": {
+  "raintotal-mrms-pr-120h.json": {
+   "bytes": 353559
+  },
+  "raintotal-mrms-pr-12h.json": {
+   "bytes": 261971
+  },
+  "raintotal-mrms-pr-144h.json": {
+   "bytes": 366306
+  },
+  "raintotal-mrms-pr-168h.json": {
+   "bytes": 373225
+  },
+  "raintotal-mrms-pr-1h.json": {
+   "bytes": 209334
+  },
+  "raintotal-mrms-pr-3h.json": {
+   "bytes": 214921
+  },
+  "raintotal-mrms-pr-48h.json": {
+   "bytes": 342651
+  },
+  "raintotal-mrms-pr-6h.json": {
+   "bytes": 222645
+  },
+  "raintotal-mrms-pr-72h.json": {
+   "bytes": 342707
+  },
+  "raintotal-mrms-pr-96h.json": {
+   "bytes": 344802
+  },
+  "raintotal-mrms-pr.coverage.json": {
+   "bytes": 8216
+  },
+  "raintotal-mrms-pr.json": {
+   "bytes": 338729,
+   "sha256": "59d2188b732e42f23c8c4eef3a54c5a11edba13c4b64c338dae83aa4ca2717ac"
+  }
+ },
+ "health": {
+  "raintotal-mrms-pr": {
+   "root": "raintotal-mrms-pr.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

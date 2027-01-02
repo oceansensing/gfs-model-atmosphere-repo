@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "jet-gfs",
+ "title": "GFS wind at 250 hPa, the jet stream",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T22:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2027-01-02T22:00:00Z"
+ ],
+ "files": {
+  "jet-gfs.json": {
+   "bytes": 1947678,
+   "sha256": "8899d7d5df424f6bd4844ffcf0ead42f64bcfeec7244d8442dc735c6f3d92922"
+  },
+  "jet-gfs.v20270102T2100Z.json": {
+   "bytes": 1932396
+  },
+  "jet-gfs.v20270102T2200Z.json": {
+   "bytes": 1931474
+  },
+  "jet-gfs.v20270104T2200Z.json": {
+   "bytes": 1922769
+  }
+ }
+}

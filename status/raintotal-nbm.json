@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "product": "raintotal-nbm",
+ "title": "Rain and melted snow forecast, next 6 hours to 7 days, around the United States (NOAA NBM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:08Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-03T00:00:00Z",
+ "modelRun": "2027-01-02T18:00:00Z",
+ "source": "NOAA, National Blend of Models (NBM)",
+ "hours": [
+  "2027-01-03T00:00:00Z"
+ ],
+ "files": {
+  "raintotal-nbm-108h.json": {
+   "bytes": 4912761
+  },
+  "raintotal-nbm-12h.json": {
+   "bytes": 4677802
+  },
+  "raintotal-nbm-132h.json": {
+   "bytes": 4933564
+  },
+  "raintotal-nbm-156h.json": {
+   "bytes": 4958696
+  },
+  "raintotal-nbm-18h.json": {
+   "bytes": 4709929
+  },
+  "raintotal-nbm-24h.json": {
+   "bytes": 4744705
+  },
+  "raintotal-nbm-30h.json": {
+   "bytes": 4769987
+  },
+  "raintotal-nbm-36h.json": {
+   "bytes": 4791711
+  },
+  "raintotal-nbm-42h.json": {
+   "bytes": 4807939
+  },
+  "raintotal-nbm-48h.json": {
+   "bytes": 4827911
+  },
+  "raintotal-nbm-54h.json": {
+   "bytes": 4837515
+  },
+  "raintotal-nbm-60h.json": {
+   "bytes": 4849365
+  },
+  "raintotal-nbm-66h.json": {
+   "bytes": 4859414
+  },
+  "raintotal-nbm-6h.json": {
+   "bytes": 4632855
+  },
+  "raintotal-nbm-84h.json": {
+   "bytes": 4894533
+  },
+  "raintotal-nbm.coverage.json": {
+   "bytes": 2516944
+  },
+  "raintotal-nbm.json": {
+   "bytes": 4875573,
+   "sha256": "a3d6f546c97ca4bccb265f8ee1d33bfb137c3519285c0589810b98787d838a71"
+  }
+ },
+ "health": {
+  "raintotal-nbm": {
+   "root": "raintotal-nbm.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

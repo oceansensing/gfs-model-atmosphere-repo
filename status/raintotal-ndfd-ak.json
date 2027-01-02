@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "product": "raintotal-ndfd-ak",
+ "title": "Rain and melted snow forecast, next 6 hours to 7 days, Alaska (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:25Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-03T00:00:00Z",
+ "modelRun": "2027-01-02T21:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2027-01-03T00:00:00Z"
+ ],
+ "files": {
+  "raintotal-ndfd-ak-108h.json": {
+   "bytes": 2973557
+  },
+  "raintotal-ndfd-ak-12h.json": {
+   "bytes": 2843007
+  },
+  "raintotal-ndfd-ak-132h.json": {
+   "bytes": 2982339
+  },
+  "raintotal-ndfd-ak-156h.json": {
+   "bytes": 2989420
+  },
+  "raintotal-ndfd-ak-18h.json": {
+   "bytes": 2871415
+  },
+  "raintotal-ndfd-ak-24h.json": {
+   "bytes": 2886122
+  },
+  "raintotal-ndfd-ak-30h.json": {
+   "bytes": 2896643
+  },
+  "raintotal-ndfd-ak-36h.json": {
+   "bytes": 2907411
+  },
+  "raintotal-ndfd-ak-42h.json": {
+   "bytes": 2917375
+  },
+  "raintotal-ndfd-ak-48h.json": {
+   "bytes": 2924132
+  },
+  "raintotal-ndfd-ak-54h.json": {
+   "bytes": 2932069
+  },
+  "raintotal-ndfd-ak-60h.json": {
+   "bytes": 2938867
+  },
+  "raintotal-ndfd-ak-66h.json": {
+   "bytes": 2941796
+  },
+  "raintotal-ndfd-ak-6h.json": {
+   "bytes": 2801187
+  },
+  "raintotal-ndfd-ak-84h.json": {
+   "bytes": 2952219
+  },
+  "raintotal-ndfd-ak.coverage.json": {
+   "bytes": 61646
+  },
+  "raintotal-ndfd-ak.json": {
+   "bytes": 2949540,
+   "sha256": "76914d3a647bab5b3f52b72bb9796e102550ce04c927db6465aac1b901660ee3"
+  }
+ },
+ "health": {
+  "raintotal-ndfd-ak": {
+   "root": "raintotal-ndfd-ak.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "NOAA's National Blend of Models",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "product": "raintotal-mrms-ak",
+ "title": "Rain and melted snow that fell, last 1 hour to 7 days, Alaska (NOAA MRMS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:54Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T20:00:00Z",
+ "modelRun": null,
+ "source": "NOAA MRMS, multi-sensor precipitation estimate (Pass 2)",
+ "hours": [
+  "2027-01-02T20:00:00Z"
+ ],
+ "files": {
+  "raintotal-mrms-ak-120h.json": {
+   "bytes": 1651403
+  },
+  "raintotal-mrms-ak-12h.json": {
+   "bytes": 1280347
+  },
+  "raintotal-mrms-ak-144h.json": {
+   "bytes": 1701189
+  },
+  "raintotal-mrms-ak-168h.json": {
+   "bytes": 1709378
+  },
+  "raintotal-mrms-ak-1h.json": {
+   "bytes": 1125223
+  },
+  "raintotal-mrms-ak-3h.json": {
+   "bytes": 1170091
+  },
+  "raintotal-mrms-ak-48h.json": {
+   "bytes": 1497029
+  },
+  "raintotal-mrms-ak-6h.json": {
+   "bytes": 1204776
+  },
+  "raintotal-mrms-ak-72h.json": {
+   "bytes": 1575035
+  },
+  "raintotal-mrms-ak-96h.json": {
+   "bytes": 1615031
+  },
+  "raintotal-mrms-ak.coverage.json": {
+   "bytes": 43466
+  },
+  "raintotal-mrms-ak.json": {
+   "bytes": 1367554,
+   "sha256": "2f61cf1a2934ddb1b4933668dbe906239a8138ab2d8a7f5592ec0b40c21f870c"
+  }
+ },
+ "health": {
+  "raintotal-mrms-ak": {
+   "root": "raintotal-mrms-ak.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

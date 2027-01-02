@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "frz-gfs",
+ "title": "GFS freezing level above sea level",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T22:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2027-01-02T22:00:00Z"
+ ],
+ "files": {
+  "frz-gfs.json": {
+   "bytes": 5062676,
+   "sha256": "1ae133956e682d1e5ac595ac617e329cb56031515bdb7d08e9d6300cfc4da55d"
+  },
+  "frz-gfs.v20270102T2100Z.json": {
+   "bytes": 5054138
+  },
+  "frz-gfs.v20270102T2200Z.json": {
+   "bytes": 5054574
+  },
+  "frz-gfs.v20270104T2200Z.json": {
+   "bytes": 5047520
+  }
+ }
+}

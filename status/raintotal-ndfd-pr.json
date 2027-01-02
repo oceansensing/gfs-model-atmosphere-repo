@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "product": "raintotal-ndfd-pr",
+ "title": "Rain forecast, next 6 hours to 7 days, Puerto Rico and the U.S. Virgin Islands (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-03T00:00:00Z",
+ "modelRun": "2027-01-02T20:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2027-01-03T00:00:00Z"
+ ],
+ "files": {
+  "raintotal-ndfd-pr-108h.json": {
+   "bytes": 348275
+  },
+  "raintotal-ndfd-pr-12h.json": {
+   "bytes": 276182
+  },
+  "raintotal-ndfd-pr-132h.json": {
+   "bytes": 354023
+  },
+  "raintotal-ndfd-pr-156h.json": {
+   "bytes": 376763
+  },
+  "raintotal-ndfd-pr-18h.json": {
+   "bytes": 277376
+  },
+  "raintotal-ndfd-pr-24h.json": {
+   "bytes": 286006
+  },
+  "raintotal-ndfd-pr-30h.json": {
+   "bytes": 311137
+  },
+  "raintotal-ndfd-pr-36h.json": {
+   "bytes": 336678
+  },
+  "raintotal-ndfd-pr-42h.json": {
+   "bytes": 341540
+  },
+  "raintotal-ndfd-pr-48h.json": {
+   "bytes": 344602
+  },
+  "raintotal-ndfd-pr-54h.json": {
+   "bytes": 346305
+  },
+  "raintotal-ndfd-pr-60h.json": {
+   "bytes": 347525
+  },
+  "raintotal-ndfd-pr-66h.json": {
+   "bytes": 347688
+  },
+  "raintotal-ndfd-pr-6h.json": {
+   "bytes": 274440
+  },
+  "raintotal-ndfd-pr-84h.json": {
+   "bytes": 347824
+  },
+  "raintotal-ndfd-pr.coverage.json": {
+   "bytes": 8218
+  },
+  "raintotal-ndfd-pr.json": {
+   "bytes": 350913,
+   "sha256": "b3926c3b18c45c5ca4b0608ae4b87bfb878e76d879fce4ad66bd11531e784eed"
+  }
+ },
+ "health": {
+  "raintotal-ndfd-pr": {
+   "root": "raintotal-ndfd-pr.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "NWS's Weather Prediction Center",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

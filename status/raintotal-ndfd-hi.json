@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "product": "raintotal-ndfd-hi",
+ "title": "Rain and melted snow forecast, next 6 hours to 3 days, Hawaii (NWS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:58Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-03T00:00:00Z",
+ "modelRun": "2027-01-02T20:00:00Z",
+ "source": "National Weather Service, National Digital Forecast Database",
+ "hours": [
+  "2027-01-03T00:00:00Z"
+ ],
+ "files": {
+  "raintotal-ndfd-hi-12h.json": {
+   "bytes": 408938
+  },
+  "raintotal-ndfd-hi-18h.json": {
+   "bytes": 409066
+  },
+  "raintotal-ndfd-hi-24h.json": {
+   "bytes": 409811
+  },
+  "raintotal-ndfd-hi-30h.json": {
+   "bytes": 409924
+  },
+  "raintotal-ndfd-hi-36h.json": {
+   "bytes": 410150
+  },
+  "raintotal-ndfd-hi-42h.json": {
+   "bytes": 410366
+  },
+  "raintotal-ndfd-hi-48h.json": {
+   "bytes": 410650
+  },
+  "raintotal-ndfd-hi-54h.json": {
+   "bytes": 410845
+  },
+  "raintotal-ndfd-hi-6h.json": {
+   "bytes": 380694
+  },
+  "raintotal-ndfd-hi.coverage.json": {
+   "bytes": 8370
+  },
+  "raintotal-ndfd-hi.json": {
+   "bytes": 413114,
+   "sha256": "206e89213986a74c2864fc1789699de1f87b9decb4cd50bf2e95310653f1b4b2"
+  }
+ },
+ "health": {
+  "raintotal-ndfd-hi": {
+   "root": "raintotal-ndfd-hi.json",
+   "servers": [
+    {
+     "name": "NOAA's cloud copy",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

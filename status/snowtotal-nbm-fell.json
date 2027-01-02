@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "snowtotal-nbm-fell",
+ "title": "Snow that fell, last 6 hours to 7 days, around the United States (NOAA NBM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:31:17Z",
+ "updated": "2027-01-02T20:34:12Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": null,
+ "source": "NOAA, National Blend of Models (NBM)",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "snowtotal-nbm-fell-120h.json": {
+   "bytes": 4527235
+  },
+  "snowtotal-nbm-fell-144h.json": {
+   "bytes": 4529466
+  },
+  "snowtotal-nbm-fell-168h.json": {
+   "bytes": 4551732
+  },
+  "snowtotal-nbm-fell-48h.json": {
+   "bytes": 4440924
+  },
+  "snowtotal-nbm-fell-6h.json": {
+   "bytes": 4393118
+  },
+  "snowtotal-nbm-fell-72h.json": {
+   "bytes": 4482731
+  },
+  "snowtotal-nbm-fell-96h.json": {
+   "bytes": 4515696
+  },
+  "snowtotal-nbm-fell.coverage.json": {
+   "bytes": 2516944
+  },
+  "snowtotal-nbm-fell.json": {
+   "bytes": 4407741,
+   "sha256": "3e5b097d1b05aacc1af35a3e2d05384b1cff7133348eea736899c21f11d7f1c5"
+  }
+ }
+}

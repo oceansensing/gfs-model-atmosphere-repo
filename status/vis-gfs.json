@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "vis-gfs",
+ "title": "GFS visibility at the surface",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T22:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2027-01-02T22:00:00Z"
+ ],
+ "files": {
+  "vis-gfs.json": {
+   "bytes": 5002165,
+   "sha256": "7eae68dad3bcb392edc3e4186f66f472449f46e351985ea467320603ee966d6e"
+  },
+  "vis-gfs.v20270102T2100Z.json": {
+   "bytes": 4994839
+  },
+  "vis-gfs.v20270102T2200Z.json": {
+   "bytes": 4994063
+  },
+  "vis-gfs.v20270104T2200Z.json": {
+   "bytes": 5007406
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "cloudlow-gfs",
+ "title": "GFS low cloud cover",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:32:47Z",
+ "began": "2027-01-02T21:30:30Z",
+ "updated": "2027-01-02T21:32:47Z",
+ "hour": "2027-01-02T22:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP GFS",
+ "hours": [
+  "2027-01-02T22:00:00Z"
+ ],
+ "files": {
+  "cloudlow-gfs.json": {
+   "bytes": 2914535,
+   "sha256": "2aaa3304e0fc7739d40bb9f2b2897618816649ea9b57bdd69dcfaca83f56f644"
+  },
+  "cloudlow-gfs.v20270102T2100Z.json": {
+   "bytes": 2908983
+  },
+  "cloudlow-gfs.v20270102T2200Z.json": {
+   "bytes": 2906068
+  },
+  "cloudlow-gfs.v20270104T2200Z.json": {
+   "bytes": 2872302
+  }
+ }
+}
